@@ -12,7 +12,7 @@ catalog:
   '@vitest/coverage-istanbul': '^4.0.7'
   'react': '19.2.0'
   'react-dom': '19.2.0'
-  'react-router': '^7.9.5'
+  'react-router': '^7.11.0'
   'zod': '^3.25.76'
   'vitest': '^4.0.7'
   'vite': '^7.1.12'
