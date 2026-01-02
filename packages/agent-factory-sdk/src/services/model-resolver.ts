@@ -88,9 +88,18 @@ async function createProvider(
         defaultModel: getEnv('WEBLLM_MODEL') ?? modelName,
       });
     }
+    case 'llama_cpp': {
+      const { createLlamaCppModelProvider } = await import(
+        './models/llama-cpp.provider'
+      );
+      return createLlamaCppModelProvider({
+        baseUrl: requireEnv('LLAMA_CPP_BASE_URL', 'Llama.cpp'),
+        defaultModel: modelName,
+      });
+    }
     default:
       throw new Error(
-        `[AgentFactory] Unsupported provider '${providerId}'. Available providers: azure, ollama, browser, transformer-browser, transformer, webllm.`,
+        `[AgentFactory] Unsupported provider '${providerId}'. Available providers: azure, ollama, browser, transformer-browser, transformer, webllm, llama-cpp.`,
       );
   }
 }
