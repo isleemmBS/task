@@ -27,7 +27,7 @@
     "@ai-sdk/openai": "^2.0.68",
     "@ai-sdk/provider": "^2.0.0",
     "@duckdb/node-api": "1.4.2-r.1",
-    "@langchain/core": "^0.3.0",
+    "@langchain/core": "^0.3.80",
     "@mlc-ai/web-llm": "^0.2.79",
     "@qwery/agent-factory-sdk": "workspace:*",
     "@qwery/domain": "workspace:*",
